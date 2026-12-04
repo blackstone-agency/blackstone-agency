@@ -1,6 +1,6 @@
 (function(){
   var b=document.body,h=document.querySelector('.hdr'),cb=document.querySelector('.callbar');
-  var mb=document.querySelector('.menu-btn');
+  var mb=document.querySelector('.menu');
   if(mb){mb.addEventListener('click',function(){var o=b.classList.toggle('open');mb.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':'';});
     document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){b.classList.remove('open');mb.setAttribute('aria-expanded','false');document.documentElement.style.overflow='';});});}
   function onS(){var y=window.scrollY;if(h)h.classList.toggle('solid',y>20);if(cb)cb.classList.toggle('show',y>500);}
