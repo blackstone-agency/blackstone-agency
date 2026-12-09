@@ -540,3 +540,13 @@ html,body{overflow-x:clip}
 .offer .kicker{color:var(--steel-soft)}
 .pick>span>span:nth-child(2){display:block}
 .logo img{width:44px}
+/* Grid-Kinder dürfen schrumpfen (verhindert horizontales Scrollen auf iOS) */
+.book>*,.layout>*,.inq>*,.contact>*,.split>*,.faq-grid>*,.offer>*,.mapcard>*,.hero .wrap>*,.band .wrap>*,.wz,.wz-step,.wz-main{min-width:0}
+.days{max-width:100%}
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+.day,.time{position:relative}.pick input,.day input,.time input{left:0;top:0;width:1px;height:1px}
+.nav .dd-m a{font-family:var(--body);font-weight:400}
+.nav .dd-m a b{font-family:var(--display);font-weight:700}
+.form .fh{flex-wrap:wrap;row-gap:.3rem}
+.form .fh b{white-space:nowrap}
