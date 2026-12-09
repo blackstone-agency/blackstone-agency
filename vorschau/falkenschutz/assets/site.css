@@ -105,7 +105,7 @@ svg.arr{transition:transform .2s}
 
 /* page hero (subpages) */
 .phero{background:var(--navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
-.phero::after{content:"";position:absolute;right:-60px;top:50%;width:520px;height:230px;transform:translateY(-50%);background:url(img/logo-falke-weiss.svg) no-repeat center/contain;opacity:.07;z-index:-1}
+.phero::after{content:"";position:absolute;right:-60px;top:50%;width:520px;height:230px;transform:translateY(-50%);background:url(img/logo-schild-weiss.svg) no-repeat center/contain;opacity:.07;z-index:-1}
 .phero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;z-index:-1}
 .phero .wrap{padding-top:clamp(2.5rem,5vw,3.5rem);padding-bottom:clamp(2.5rem,5vw,3.5rem)}
 .crumbs{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--steel-soft);margin-bottom:1.2rem}
@@ -221,7 +221,7 @@ svg.arr{transition:transform .2s}
 
 /* CTA band */
 .band{background:var(--navy-deep);color:#fff;position:relative;overflow:hidden;isolation:isolate}
-.band::after{content:"";position:absolute;right:-80px;bottom:-60px;width:460px;height:200px;background:url(img/logo-falke-weiss.svg) no-repeat center/contain;opacity:.07;z-index:-1}
+.band::after{content:"";position:absolute;right:-80px;bottom:-60px;width:460px;height:200px;background:url(img/logo-schild-weiss.svg) no-repeat center/contain;opacity:.07;z-index:-1}
 .band .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;padding-top:3.5rem;padding-bottom:3.5rem}
 .band h2{color:#fff}
 .band p{color:#c9d5df;margin-top:.7rem}
@@ -348,7 +348,7 @@ html,body{overflow-x:clip}
 /* ===== Sicherheitsanalyse ===== */
 .offer{display:grid;grid-template-columns:1.05fr 1fr;border-radius:var(--rp);overflow:hidden;box-shadow:var(--sh2);background:#fff;border:1px solid var(--line)}
 .offer .l{background:var(--navy-deep);color:#fff;padding:clamp(1.8rem,4vw,3rem);position:relative;isolation:isolate;overflow:hidden}
-.offer .l::after{content:"";position:absolute;right:-70px;bottom:-40px;width:380px;height:170px;background:url(img/logo-falke-weiss.svg) no-repeat center/contain;opacity:.06;z-index:-1}
+.offer .l::after{content:"";position:absolute;right:-70px;bottom:-40px;width:380px;height:170px;background:url(img/logo-schild-weiss.svg) no-repeat center/contain;opacity:.06;z-index:-1}
 .offer .l h2{color:#fff;margin-top:.9rem}
 .offer .l p{color:#c9d5df;margin-top:1rem}
 .offer .badge{display:inline-flex;gap:.5rem;align-items:center;margin-top:1.6rem;padding:.45rem .8rem;border:1px solid rgba(255,255,255,.3);border-radius:99px;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#fff}
