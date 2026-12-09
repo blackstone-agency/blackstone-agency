@@ -550,3 +550,56 @@ html,body{overflow-x:hidden}
 .nav .dd-m a b{font-family:var(--display);font-weight:700}
 .form .fh{flex-wrap:wrap;row-gap:.3rem}
 .form .fh b{white-space:nowrap}
+/* ===== Piktogramme ===== */
+.trust{background:var(--navy-deep);color:#dbe4ec;border-top:1px solid var(--line-navy)}
+.trust .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.trust .wrap>div{display:flex;align-items:center;gap:.75rem;padding:1.1rem .9rem;font-family:var(--display);font-weight:600;font-size:.9rem;line-height:1.25;border-left:1px solid var(--line-navy)}
+.trust .wrap>div:first-child{border-left:0;padding-left:0}
+.trust span{flex:0 0 38px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;color:#fff}
+.trust svg{width:19px;height:19px}
+.trust.light{background:#fff;color:var(--navy-deep);border-bottom:1px solid var(--line);border-top:0}
+.trust.light .wrap>div{border-color:var(--line)}
+.trust.light span{border-color:var(--line-strong);color:var(--navy);background:var(--paper)}
+.ri{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#fbf1e2;color:var(--gold);margin-bottom:1rem}
+.ri svg{width:22px;height:22px}
+.opt .l.pi{width:40px;height:40px;border-radius:10px}
+.opt .l.pi svg{width:20px;height:20px}
+.on-navy .opt .l.pi{background:rgba(255,255,255,.06)}
+.gi{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--navy);color:#fff;margin-bottom:1rem}
+.gi svg{width:20px;height:20px}
+.facts-tbl th{white-space:nowrap}
+.facts-tbl .fi{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;background:var(--paper-2);color:var(--navy);margin-right:.6rem;vertical-align:middle}
+.facts-tbl .fi svg{width:14px;height:14px}
+@media (max-width:1080px){.trust .wrap{grid-template-columns:repeat(3,1fr)}.trust .wrap>div:nth-child(4){border-left:0;padding-left:0}}
+@media (max-width:720px){
+  .trust .wrap{grid-template-columns:1fr 1fr;padding-top:.4rem;padding-bottom:.4rem}
+  .trust .wrap>div{border-left:0;padding:.7rem 0;font-size:.84rem}
+  .trust .wrap>div:last-child{grid-column:1/-1}
+  .facts-tbl th{white-space:normal}
+}
+/* ===== Piktogramm-Animationen ===== */
+.ico-anim svg :is(path,circle,rect,line,polyline,polygon){stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.15s cubic-bezier(.65,0,.35,1) var(--d,0s)}
+.ico-anim.drawn svg :is(path,circle,rect,line,polyline,polygon){stroke-dashoffset:0}
+.ico-anim svg :is(path,circle,rect)[fill="currentColor"]{stroke-dasharray:none}
+.ico-anim:is(.ri,.gi,.trust span,.opt .l.pi,.card .i,.blk .i,.facts-tbl .fi,.side .ic){opacity:0;transform:scale(.7) rotate(-8deg);transition:opacity .5s ease var(--d,0s),transform .7s cubic-bezier(.34,1.56,.64,1) var(--d,0s),background .3s,color .3s,box-shadow .3s}
+.ico-anim.drawn:is(.ri,.gi,.trust span,.opt .l.pi,.card .i,.blk .i,.facts-tbl .fi,.side .ic){opacity:1;transform:none}
+/* Hover: Symbol hebt sich, goldener Ring */
+.card .i,.blk .i,.gi{position:relative}
+.card .i::after,.gi::after,.blk .i::after{content:"";position:absolute;inset:-5px;border-radius:13px;border:1.5px solid var(--gold);opacity:0;transform:scale(.85);transition:opacity .3s,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.card:hover .i,.group:hover .gi,.blk:hover .i{transform:translateY(-2px) scale(1.06)!important;box-shadow:0 10px 22px -10px rgba(15,42,68,.6)}
+.card:hover .i::after,.group:hover .gi::after,.blk:hover .i::after{opacity:1;transform:none}
+.card:hover .i svg,.group:hover .gi svg,.blk:hover .i svg{animation:wig .6s ease}
+@keyframes wig{30%{transform:rotate(-10deg)}60%{transform:rotate(6deg)}100%{transform:none}}
+.risk>div:hover .ri{background:var(--gold);color:#fff}
+.trust .wrap>div:hover span{background:#fff;color:var(--navy);border-color:#fff}
+.trust.light .wrap>div:hover span{background:var(--navy);color:#fff;border-color:var(--navy)}
+/* 24/7: dauerhaft pulsierender Ring am Uhr-/Telefon-Symbol */
+.trust .wrap>div:nth-child(2) span,.fact:first-child span svg{position:relative}
+.trust .wrap>div:nth-child(2) span::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid #5bd48a;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.trust .wrap>div:nth-child(2) span{position:relative}
+.fact:first-child span svg{animation:shake 3.2s ease-in-out infinite;transform-origin:50% 50%}
+@keyframes shake{0%,82%,100%{transform:none}85%{transform:rotate(-14deg)}88%{transform:rotate(12deg)}91%{transform:rotate(-8deg)}94%{transform:rotate(5deg)}}
+.checks li svg{transition:transform .3s}
+.checks li:hover svg{transform:scale(1.25)}
+@media (prefers-reduced-motion:reduce){.ico-anim,.ico-anim *{opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}

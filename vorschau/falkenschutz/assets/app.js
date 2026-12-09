@@ -29,6 +29,25 @@
     document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
   } else document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});
 
+
+  /* ---------- Piktogramme: Linien zeichnen sich beim Erscheinen ---------- */
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ICO='.trust span,.ri,.opt .l.pi,.gi,.card .i,.blk .i,.ms .top,.facts-tbl .fi,.fact span,.side .ic,.answer,.offer .checks li,.checks li';
+  if(!reduce&&'IntersectionObserver' in window){
+    var groups=[].slice.call(document.querySelectorAll(ICO));
+    groups.forEach(function(g){
+      var svg=g.querySelector('svg');if(!svg)return;
+      svg.querySelectorAll('path,circle,rect,line,polyline,polygon').forEach(function(el){el.setAttribute('pathLength','1');});
+      g.classList.add('ico-anim');
+    });
+    var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+      var sib=[].slice.call(e.target.parentElement?e.target.parentElement.parentElement.querySelectorAll('.ico-anim'):[]);
+      var i=Math.max(0,sib.indexOf(e.target));
+      e.target.style.setProperty('--d',Math.min(i,8)*0.09+'s');
+      e.target.classList.add('drawn');io2.unobserve(e.target);});},{rootMargin:'0px 0px -8% 0px',threshold:.4});
+    groups.forEach(function(g){if(g.classList.contains('ico-anim'))io2.observe(g);});
+  }
+
   /* ---------- CTA-Banner (nach Scrolltiefe oder Zeit) ---------- */
   var nb=document.querySelector('.nudge');
   if(nb && store('fs-nudge')!=='x'){
