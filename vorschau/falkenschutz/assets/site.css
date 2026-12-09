@@ -539,3 +539,4 @@ html,body{overflow-x:clip}
 [hidden]{display:none!important}
 .offer .kicker{color:var(--steel-soft)}
 .pick>span>span:nth-child(2){display:block}
+.logo img{width:44px}
