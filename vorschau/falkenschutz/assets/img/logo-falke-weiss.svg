@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 8 90 102">
+  <defs>
+    <path id="shield" d="M58 20 C70 26 82 28 94 27 V62 C94 84 79 99 58 108 C37 99 22 84 22 62 V27 C34 28 46 26 58 20Z"/>
+    <g id="falcon" transform="translate(-2 11) scale(.96)">
+      <path d="M60 52 C56 44 50 36 40 26 C34 20 26 12 14 1 C30 8 44 16 54 23 C61 27.4 67.6 32.6 73 38.6 C72 44 68 49 60 52Z"/>
+      <path d="M61 56.4 C66.4 55.8 71.6 56.6 75 59 C71 65 66 71 60 76.4 C56 80 52 83 48 85.6 C51 80.6 54 75.6 56.4 70.6 C58 66 59.6 61 61 56.4Z"/>
+      <path d="M89.4 49.4 C85.6 54.2 79.8 57.8 72 60.8 C64 63.8 56 65.4 49 66.2 L34 71.2 C32 71.8 30.6 69.6 32.2 68.4 L33.4 66.4 L32 64.8 C31 63.6 31.8 62 33.4 62 L46 59.6 C54 56.6 61 52.6 66 47.6 C70 43.4 75 40.4 80 39.2 C84 38.2 87.4 38.6 89.4 40.6 C90.8 42.2 90.8 45.6 89.4 49.4Z"/>
+      <path d="M88.8 40.4 C91.8 40.8 94 42.6 95.2 45.4 C95.7 46.3 95.7 47.6 95.2 48.8 C94.7 47.7 93.7 47 92.5 47 C91.6 48.1 90.4 48.6 89 48.6 Z"/>
+    </g>
+    <clipPath id="inS"><use href="#shield"/></clipPath>
+    <mask id="outS"><rect width="120" height="120" fill="#fff"/><use href="#shield" fill="#000"/></mask>
+  </defs>
+  <use href="#shield" fill="#ffffff"/>
+  <g fill="#0b1f33" clip-path="url(#inS)"><use href="#falcon"/></g>
+  <g fill="#ffffff" mask="url(#outS)"><use href="#falcon"/></g>
+  <circle cx="81.2" cy="51.6" r="1.7" fill="#ffffff"/>
+  <path d="M80.4 53.8 C80.6 56.4 79.6 58.8 77.8 61" stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>
