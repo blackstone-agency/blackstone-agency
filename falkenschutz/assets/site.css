@@ -113,7 +113,7 @@ svg.arr{transition:transform .2s}
 .phero h1{color:#fff;margin-top:.9rem}
 .phero p{color:#d3dde6;font-size:clamp(1.06rem,1rem + .42vw,1.25rem);max-width:44rem;margin-top:1rem;line-height:1.55}
 
-/* service list */
+/* Leistungsübersicht */
 .svc{border-top:1px solid var(--line-strong)}
 .svc a{display:grid;grid-template-columns:28px 40px minmax(220px,1fr) 2fr 40px;gap:1.2rem;align-items:center;padding:1.45rem 0;border-bottom:1px solid var(--line-strong);text-decoration:none;transition:background .2s,padding .25s}
 .svc a:hover{background:rgba(255,255,255,.45);padding-left:.8rem;padding-right:.8rem}
