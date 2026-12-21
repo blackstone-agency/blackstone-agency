@@ -1,3 +1,6 @@
+if (/^https?:$/.test(location.protocol) && /\/index\.html$/i.test(location.pathname)) {
+  history.replaceState(history.state, '', './' + location.search + location.hash);
+}
 (function(){
   'use strict';
   var MAIL='info@falkenschutz.de';
